@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Инфраструктура - Макеевка</title>
+    <link rel="stylesheet" href="css/header.footer.css">
+    <link rel="stylesheet" href="css/infrastructure.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История города</a></li>
+            <li><a href="infrastructure.html">Инфраструктура</a></li>
+            <li><a href="culture.html">Культура и искусство</a></li>
+            <li><a href="feedback.html">Обратная связь</a></li>
+            <li><a href="about.html">О разработчике</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+</header>
+
+<main>
+    <!-- Описание города -->
+    <section class="infra-description">
+        <h1>Инфраструктура Макеевки</h1>
+        <p>Город обладает развитой инфраструктурой: современные дороги, жилые кварталы, учебные и медицинские учреждения, торговые и спортивные объекты.</p>
+    </section>
+
+    <!-- Карта города -->
+    <section class="infra-map">
+        <h2>Географическое положение</h2>
+        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.962260%2C48.045071&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgoxNDQ0NTM0ODMyEh7QoNC-0YHRgdC40Y8sINCc0LDQutC10LXQstC60LAiCg0D3RdCFaUvQEI%2C&z=12.68"
+                width="100%" height="400" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- Административные районы -->
+    <section class="infra-admin">
+        <h2>Административное деление</h2>
+        <div class="admin-cards">
+            <div class="admin-card">Центральный район</div>
+            <div class="admin-card">Северный район</div>
+            <div class="admin-card">Южный район</div>
+            <div class="admin-card">Восточный район</div>
+        </div>
+    </section>
+
+    <!-- Общественный транспорт -->
+    <section class="infra-transport">
+        <h2>Общественный транспорт</h2>
+        <p>Городская транспортная сеть включает автобусы, троллейбусы, маршрутные такси и пригородные электрички. Основные маршруты соединяют жилые районы с центром города и промышленными зонами.</p>
+    </section>
+
+    <!-- Карточки объектов инфраструктуры -->
+    <section class="infra-objects">
+        <h2>Основные объекты</h2>
+        <div class="objects-grid">
+            <div class="object-card">
+                <h3>Школы</h3>
+                <p>В городе более 20 школ с современными учебными кабинетами и спортзалами.</p>
+            </div>
+            <div class="object-card">
+                <h3>Больницы</h3>
+                <p>Несколько городских и районных больниц с отделениями скорой помощи.</p>
+            </div>
+            <div class="object-card">
+                <h3>Магазины и рынки</h3>
+                <p>Развитая сеть супермаркетов и рынков по всем районам города.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Таблица маршрутов транспорта -->
+    <section class="infra-routes">
+        <h2>Маршруты общественного транспорта</h2>
+        <div class="table-wrapper">
+            <table class="routes-table">
+                <thead>
+                <tr>
+                    <th>Маршрут</th>
+                    <th>Тип транспорта</th>
+                    <th>Основные остановки</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>№1</td>
+                    <td>Автобус</td>
+                    <td>Центр — Северный район — Восточный</td>
+                </tr>
+                <tr>
+                    <td>№5</td>
+                    <td>Троллейбус</td>
+                    <td>Южный — Центральный — Северный</td>
+                </tr>
+                <tr>
+                    <td>№12</td>
+                    <td>Маршрутка</td>
+                    <td>Центр — Восточный — Промзона</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="infra-faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <details>
+            <summary>Есть ли бесплатный Wi-Fi в общественном транспорте?</summary>
+            <p>Да, на некоторых маршрутах автобусов и троллейбусов предоставляется бесплатный Wi-Fi.</p>
+        </details>
+        <details>
+            <summary>Как оформить пропуск на парковку для жителей?</summary>
+            <p>Необходимо обратиться в городской центр административных услуг с документами на авто и паспортом.</p>
+        </details>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 Макеевка. Все права защищены.</p>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

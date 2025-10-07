@@ -1,0 +1,117 @@
+:root {
+    --bio-bg: #f8f9fa;
+    --skills-bg: #fff;
+    --progress-bg: #e9ecef;
+    --progress-fill: #6f42c1;
+}
+
+body.dark-mode {
+    --bio-bg: #1e1e1e;
+    --skills-bg: #2c2c2c;
+    --progress-bg: #555;
+    --progress-fill: #9b59b6;
+}
+
+.biography {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: var(--bio-bg);
+    transition: background-color 0.3s;
+}
+
+.bio-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    align-items: center;
+    text-align: center;
+}
+
+.photo-block img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.info-block h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.info-block h2 {
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--nav-link);
+    margin-bottom: 15px;
+}
+
+.info-block p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-style: italic;
+}
+
+.skills {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: var(--skills-bg);
+    transition: background-color 0.3s;
+}
+
+.skills h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: var(--nav-link);
+}
+
+.skill-bar {
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.skill-name {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.progress {
+    width: 100%;
+    background-color: var(--progress-bg);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 30px;
+    background-color: var(--progress-fill);
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px 0 0 25px;
+    transition: width 1s ease-in-out, background-color 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+@media (max-width: 768px) {
+    .bio-container {
+        flex-direction: column;
+    }
+
+    .photo-block img {
+        width: 200px;
+        height: 200px;
+    }
+}

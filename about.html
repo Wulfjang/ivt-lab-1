@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О разработчике</title>
+    <link rel="stylesheet" href="css/header.footer.css">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История города</a></li>
+            <li><a href="infrastructure.html">Инфраструктура</a></li>
+            <li><a href="culture.html">Культура и искусство</a></li>
+            <li><a href="feedback.html">Обратная связь</a></li>
+            <li><a href="about.html">О разработчике</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+</header>
+
+<main>
+    <section class="biography">
+        <div class="bio-container">
+            <div class="photo-block">
+                <img src="images/photo.jpg" alt="Андрей Кривенчук">
+            </div>
+            <div class="info-block">
+                <h1>Кривенчук Андрей Юрьевич</h1>
+                <h2>Студент | Инженер-электроник</h2>
+                <p>
+                    Меня зовут Андрей, мне 21 год. Живу в г. Макеевка. Работаю инженером-электроником в ГБПОУ "МПК".
+                    Учусь в ФГБОУ ВО "Донгу" на 3 курсе бакалавриата по специальности 09.03.01 Информатика и вычислительная техника.
+                    Не курю, не пью.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2>Мои навыки</h2>
+        <div class="skill-bar">
+            <span class="skill-name">Ассемблер</span>
+            <div class="progress">
+                <div class="progress-fill" style="width: 30%">30%</div>
+            </div>
+        </div>
+        <div class="skill-bar">
+            <span class="skill-name">C#</span>
+            <div class="progress">
+                <div class="progress-fill" style="width: 70%">70%</div>
+            </div>
+        </div>
+        <div class="skill-bar">
+            <span class="skill-name">C++</span>
+            <div class="progress">
+                <div class="progress-fill" style="width: 65%">65%</div>
+            </div>
+        </div>
+        <div class="skill-bar">
+            <span class="skill-name">Python</span>
+            <div class="progress">
+                <div class="progress-fill" style="width: 45%">45%</div>
+            </div>
+        </div>
+
+        <section class="skills">
+            <h2>Профессиональные навыки</h2>
+            <ul>
+                <li>HTML — <progress value="90" max="100"></progress> (90%)</li>
+                <li>CSS — <progress value="80" max="100"></progress> (80%)</li>
+                <li>JavaScript — <progress value="65" max="100"></progress> (65%)</li>
+            </ul>
+
+            <p>Общий уровень подготовки:
+                <meter value="0.8">80%</meter>
+            </p>
+        </section>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Андрей Кривенчук. Все права защищены.</p>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

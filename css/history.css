@@ -1,0 +1,88 @@
+:root {
+    --section-bg: #fff;
+    --table-bg: #f8f9fa;
+    --table-header-bg: #6f42c1;
+    --table-header-color: #fff;
+    --table-row-hover: #e0e0e0;
+    --table-border: #333;
+}
+
+body.dark-mode {
+    --section-bg: #2c2c2c;
+    --table-bg: #3a3a3a;
+    --table-header-bg: #9b59b6;
+    --table-header-color: #fff;
+    --table-row-hover: #4a4a4a;
+    --table-border: #fff;
+}
+
+body {
+    margin: 0;
+    background-color: var(--section-bg);
+    transition: background-color 0.3s;
+    font-family: 'Inter', sans-serif;
+}
+
+.history-intro {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.history-table {
+    padding: 40px 20px;
+}
+
+.history-table h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6f42c1;
+}
+
+.history-table table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--table-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: background-color 0.3s;
+}
+
+.history-table th,
+.history-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--table-border);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.history-table th {
+    background-color: var(--table-header-bg);
+    color: var(--table-header-color);
+}
+
+.history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.history-table tbody tr:hover {
+    background-color: var(--table-row-hover);
+    cursor: pointer;
+    transform: scale(1.01);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+body.dark-mode .history-table td,
+body.dark-mode .history-table th {
+    border-color: var(--table-border);
+    color: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+    .history-table th,
+    .history-table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

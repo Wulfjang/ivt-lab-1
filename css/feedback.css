@@ -1,0 +1,166 @@
+:root {
+    --section-bg: #fff;
+    --text-color: #222;
+    --accent-color: #6f42c1;
+    --input-bg: #f9f9f9;
+    --border-color: #ccc;
+}
+
+body.dark-mode {
+    --section-bg: #2c2c2c;
+    --text-color: #f0f0f0;
+    --input-bg: #3a3a3a;
+    --border-color: #666;
+}
+
+main {
+    flex: 1;
+}
+
+.feedback-section {
+    max-width: 700px;
+    margin: 40px auto;
+    background: var(--section-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 40px 30px;
+    transition: background-color 0.3s, color 0.3s;
+    position: relative;
+}
+
+.feedback-section h1 {
+    text-align: center;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.feedback-section h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+.feedback-section p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: var(--text-color);
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+}
+
+.feedback-form label {
+    font-weight: bold;
+    color: var(--text-color);
+    position: relative;
+}
+
+.feedback-form label::before {
+    content: "✎";
+    margin-right: 5px;
+    color: var(--accent-color);
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--input-bg);
+    font-size: 15px;
+    color: var(--text-color);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+.feedback-form input::after,
+.feedback-form textarea::after {
+    content: " ";
+    display: block;
+    height: 2px;
+    background-color: var(--accent-color);
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.feedback-form input:focus::after,
+.feedback-form textarea:focus::after {
+    width: 100%;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 5px rgba(111,66,193,0.3);
+}
+
+.feedback-form input:required {
+    border-left: 2px solid var(--accent-color);
+}
+
+.feedback-form input:disabled {
+    background-color: #eee;
+}
+
+.feedback-form button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    position: relative;
+}
+
+.feedback-form button::before {
+    content: "→";
+    margin-right: 5px;
+}
+
+.feedback-form button:hover {
+    background-color: #5a2fa3;
+}
+
+.feedback-form button:active {
+    transform: scale(0.98);
+}
+
+/* Комбинаторы */
+.feedback-form > input {
+    margin-bottom: 10px;
+}
+
+.feedback-form label + input {
+    border-color: var(--border-color);
+}
+
+/* Псевдоклассы */
+.feedback-form input:first-child {
+    font-weight: bold;
+}
+
+.feedback-form textarea:nth-child(3) {
+    background-color: #f0f0f0;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 600px) {
+    .feedback-section {
+        margin: 20px 10px;
+        padding: 30px 20px;
+    }
+}
